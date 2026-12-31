@@ -1,0 +1,10 @@
+# IPUMS CPS extract: licence restricts redistribution, and the file exceeds GitHub's 100 MiB limit
+Data File 00006.csv
+Data File 00006.csv.*
+Data File 00006.zip
+
+# System and R session files
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
